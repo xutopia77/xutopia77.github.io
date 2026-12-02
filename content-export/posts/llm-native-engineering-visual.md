@@ -137,6 +137,4 @@ category: ai
 <p style="margin: .6rem 0 0; font-size: 1.15rem; line-height: 1.8; font-weight: 750; color: #f8fafc; box-sizing: border-box">范式革命里，最贵的不是学不会工具，而是不肯换脑子——从「怎么写好代码」到「怎么指挥 AI 写好代码」。</p>
 </div>
 
----
 
-![AI新时代软件开发范式流程图](https://imgbed.xutopia.top/image-assets/d945d0b15a8efc458a368422c4af6315.jpg)
